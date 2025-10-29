@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- ✅ Charset and Viewport -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ✅ Title and Description -->
+  <title>PASHAMOB ZONE | Premium Mobile Accessories & Gadgets</title>
+  <meta name="description" content="Shop high-quality mobile accessories at PASHAMOB ZONE — chargers, cables, power banks, and more. Fast shipping and great prices for every device.">
+
+  <!-- ✅ Canonical -->
+  <link rel="canonical" href="https://pashamob-zone.vercel.app/">
+
+  <!-- ✅ SEO Additions -->
+  <meta name="keywords" content="mobile accessories, phone cases, chargers, earbuds, power banks, gadgets, PASHAMOB ZONE, smartphone accessories, mobile gadgets">
+  <meta name="language" content="English">
+  <meta name="distribution" content="global">
+  <meta name="rating" content="general">
+  <meta name="revisit-after" content="7 days">
+
+  <!-- ✅ Robots and Author -->
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="PASHAMOB ZONE">
+  <meta name="theme-color" content="#111111">
+
+  <!-- ✅ Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pashamob-zone.vercel.app/">
+  <meta property="og:title" content="PASHAMOB ZONE | Premium Mobile Accessories">
+  <meta property="og:description" content="Discover top-quality mobile accessories and gadgets at unbeatable prices. Shop now with fast delivery!">
+  <meta property="og:image" content="https://pashamob-zone.vercel.app/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:site_name" content="PASHAMOB ZONE">
+
+  <!-- ✅ Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PASHAMOB ZONE | Premium Mobile Accessories">
+  <meta name="twitter:description" content="Shop mobile accessories, chargers, and more with fast shipping at PASHAMOB ZONE.">
+  <meta name="twitter:image" content="https://pashamob-zone.vercel.app/images/og-image.jpg">
+
+  <!-- ✅ Favicon -->
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+
+  <!-- ✅ Preload Hero Image -->
+  <link rel="preload" as="image" href="/images/hero-banner.webp">
+
+  <!-- ✅ Stylesheet -->
+  <link rel="stylesheet" href="/styles.css">
+
+  <!-- ✅ Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "PASHAMOB ZONE",
+    "url": "https://pashamob-zone.vercel.app/",
+    "logo": "https://pashamob-zone.vercel.app/images/logo.png",
+    "sameAs": [
+      "https://www.facebook.com/pashamobzone",
+      "https://www.instagram.com/pashamobzone",
+      "https://twitter.com/pashamobzone"
+    ]
+  }
+  </script>
+
+  <!-- ✅ Performance -->
+  <meta http-equiv="Cache-Control" content="max-age=31536000, public">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --brand: #0d6efd;
+      --muted: #6c757d
+    }
+
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      line-height: 1.5;
+      color: #222;
+    }
+
+    .hero {
+      background: linear-gradient(180deg, rgba(13, 110, 253, 0.06), rgba(13, 110, 253, 0.02));
+      padding: 4rem 0;
+    }
+
+    .product-card img {
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .badge-sale {
+      background: #ff6b6b;
+      color: #fff;
+    }
+
+    footer {
+      background: #f8f9fa;
+    }
+
+    .feature-icon {
+      font-size: 1.6rem;
+      color: var(--brand);
+    }
+
+    .category-card img {
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .testimonial {
+      background: #fff;
+      border: 1px solid #e9ecef;
+      padding: 1.25rem;
+      border-radius: .5rem;
+    }
+
+    @media (min-width:1200px) {
+      .container-xl {
+        max-width: 1100px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ✅ Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top" aria-label="Main navigation">
+    <div class="container container-xl">
+      <a class="navbar-brand d-flex align-items-center" href="#home">
+        <img src="https://source.unsplash.com/160x40/?mobile,logo" alt="PASHAMOB ZONE logo" height="34" class="me-2">
+        <span class="fw-bold">PASHAMOB ZONE</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+
+        <form class="d-flex me-3" role="search" onsubmit="event.preventDefault(); performSearch()">
+          <input id="searchInput" class="form-control me-2" type="search" placeholder="Search accessories" aria-label="Search accessories">
+          <button class="btn btn-outline-secondary" type="button" onclick="performSearch()" aria-label="Search"><i class="bi bi-search"></i></button>
+        </form>
+
+        <div class="d-flex align-items-center">
+          <button class="btn btn-outline-primary me-2" onclick="toggleCart()" aria-label="Open shopping cart"><i class="bi bi-cart"></i> <span id="cartCount" class="badge bg-primary rounded-pill ms-1">0</span></button>
+          <a class="btn btn-primary" href="#checkout" aria-label="Go to checkout">Checkout</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ✅ Hero -->
+  <header id="home" class="hero">
+    <div class="container container-xl">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <h1 class="display-5 fw-bold">PASHAMOB ZONE — Mobile accessories that fit your life</h1>
+          <p class="lead text-muted">Cases, chargers, earbuds, screen protectors and power banks — curated for quality and durability. Free shipping on orders over $49.</p>
+          <div class="d-flex gap-2">
+            <a href="#products" class="btn btn-lg btn-primary">Shop Bestsellers</a>
+            <a href="#categories" class="btn btn-outline-secondary">Explore Categories</a>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center">
+          <img src="./images/mobile.jpg" alt="Assorted premium mobile accessories" class="img-fluid rounded shadow-sm">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ✅ Intro Section -->
+  <section class="mt-4">
+    <div class="container container-xl">
+      <p class="text-muted">Welcome to <strong>PASHAMOB ZONE</strong> — your one-stop shop for premium mobile accessories. From rugged cases to high-speed chargers, we provide tested and durable products trusted by thousands of satisfied users. Discover why we’re the best place to shop for smartphone essentials online.</p>
+    </div>
+  </section>
+
+  <!-- Rest of your HTML (Products, Categories, Testimonials, FAQ, etc.) remains as in your original file -->
+
+  <!-- ✅ Sitemap & Robots Links -->
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+  <link rel="robots" href="/robots.txt">
+
+  <!-- ✅ Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ✅ Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'GA_MEASUREMENT_ID');
+  </script>
+</body>
+
+</html>
